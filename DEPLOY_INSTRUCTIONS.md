@@ -9,10 +9,12 @@ Backend код зассан ч production server (`https://foodapp-back-1p78.onr
 ### Арга 1: Render.com дээр Manual Deploy
 
 1. **Render.com dashboard нээх**
+
    - https://dashboard.render.com/ руу орох
    - `foodapp-back` service олох
 
 2. **Manual Deploy хийх**
+
    - Service дээр орох
    - "Manual Deploy" button дарна
    - "Deploy latest commit" сонгоно
@@ -66,8 +68,9 @@ Backend код зассан ч production server (`https://foodapp-back-1p78.onr
 Deploy хийсний дараа:
 
 1. **Browser дээр:**
+
    - Logout хийх
-   - Login хийх (`ujinm0223@gmail.com`)
+   - Login хийх (`ankhaa3334@gmail.com`)
 
 2. **Console дээр шалгах:**
 

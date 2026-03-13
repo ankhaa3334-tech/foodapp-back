@@ -6,7 +6,7 @@ const checkUserRole = async () => {
     await connectToDB();
     console.log("✅ Database холбогдлоо\n");
 
-    const email = "ujinm0223@gmail.com";
+    const email = "ankhaa3334@gmail.com";
     const user = await UserModel.findOne({ email: email.toLowerCase().trim() });
 
     if (!user) {
@@ -20,7 +20,7 @@ const checkUserRole = async () => {
     console.log(`   ID: ${user._id}`);
     console.log(`   Role: ${user.role}`);
     console.log(
-      `   Is Admin: ${user.role === "admin" ? "✅ Тийм" : "❌ Үгүй"}`,
+      `   Is Admin: ${user.role === "admin" ? "✅ Тийм" : "❌ Үгүй"}`
     );
     console.log("");
 

@@ -1,6 +1,6 @@
 # Admin Эрх Өгөх Заавар
 
-## 🚀 Тодорхой Жишээ: ujinm0223@gmail.com account-д admin эрх өгөх
+## 🚀 Тодорхой Жишээ: ankhaa3334@gmail.com account-д admin эрх өгөх
 
 ### Хамгийн хурдан арга (Browser Console):
 
@@ -8,7 +8,7 @@
 2. **Дараах кодыг хуулаад ажиллуулах:**
 
 ```javascript
-const email = "ujinm0223@gmail.com";
+const email = "ankhaa3334@gmail.com";
 
 console.log("🔍 Хэрэглэгч хайж байна:", email);
 
@@ -39,7 +39,7 @@ fetch("https://foodapp-back-1p78.onrender.com/api/users")
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ userId: user._id }),
-      },
+      }
     );
   })
   .then((res) => {
@@ -53,7 +53,7 @@ fetch("https://foodapp-back-1p78.onrender.com/api/users")
       console.log("");
       console.log("📌 Дараагийн алхмууд:");
       console.log("   1. Logout хийх");
-      console.log("   2. Login хийх (ujinm0223@gmail.com)");
+      console.log("   2. Login хийх (ankhaa3334@gmail.com)");
       console.log("   3. /admin page харна уу");
     } else if (data) {
       console.log("❌ Алдаа:", data.error || data);
@@ -78,7 +78,7 @@ fetch("https://foodapp-back-1p78.onrender.com/api/users")
 
 ```javascript
 // users collection дээр очоод Find filter дээр:
-{ "email": "ujinm0223@gmail.com" }
+{ "email": "ankhaa3334@gmail.com" }
 ```
 
 ### Алхам 3: Role өөрчлөх
@@ -94,17 +94,17 @@ fetch("https://foodapp-back-1p78.onrender.com/api/users")
 // 1. Database сонгох
 use your_database_name
 
-// 2. Хэрэглэгч олох (ujinm0223@gmail.com жишээ)
-db.users.findOne({ email: "ujinm0223@gmail.com" })
+// 2. Хэрэглэгч олох (ankhaa3334@gmail.com жишээ)
+db.users.findOne({ email: "ankhaa3334@gmail.com" })
 
 // 3. Role-ийг admin болгох
 db.users.updateOne(
-  { email: "ujinm0223@gmail.com" },
+  { email: "ankhaa3334@gmail.com" },
   { $set: { role: "admin" } }
 )
 
 // 4. Шалгах
-db.users.findOne({ email: "ujinm0223@gmail.com" })
+db.users.findOne({ email: "ankhaa3334@gmail.com" })
 ```
 
 ## Арга 2: API Endpoint ашиглах
@@ -183,7 +183,7 @@ fetch("https://foodapp-back-1p78.onrender.com/api/users")
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ userId: user._id }),
-      },
+      }
     );
   })
   .then((res) => res.json())
@@ -249,7 +249,7 @@ fetch("https://foodapp-back-1p78.onrender.com/api/users")
       console.log("❌ Хэрэглэгч олдсонгүй:", email);
       console.log(
         "💡 Бүх хэрэглэгчид:",
-        users.map((u) => u.email),
+        users.map((u) => u.email)
       );
       return;
     }
@@ -272,7 +272,7 @@ fetch("https://foodapp-back-1p78.onrender.com/api/users")
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ userId: user._id }),
-      },
+      }
     );
   })
   .then((res) => {

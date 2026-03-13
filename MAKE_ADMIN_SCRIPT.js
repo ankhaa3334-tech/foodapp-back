@@ -1,7 +1,7 @@
 // Admin эрх өгөх скрипт
 // Browser Console дээр (F12) энэ кодыг ажиллуулаарай
 
-const email = "ujinm0223@gmail.com";
+const email = "ankhaa3334@gmail.com";
 
 console.log("🔍 Хэрэглэгч хайж байна:", email);
 
@@ -15,7 +15,7 @@ fetch("https://foodapp-back-1p78.onrender.com/api/users")
       console.log("Хэрэглэгч олдсонгүй:", email);
       console.log(
         " Бүх хэрэглэгчид:",
-        users.map((u) => u.email),
+        users.map((u) => u.email)
       );
       return;
     }
@@ -39,7 +39,7 @@ fetch("https://foodapp-back-1p78.onrender.com/api/users")
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ userId: user._id }),
-      },
+      }
     );
   })
   .then((res) => {
